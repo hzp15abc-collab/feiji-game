@@ -1,0 +1,1 @@
+{"name":"飞行游戏舱","short_name":"游戏舱","description":"无网络也能玩的五款游戏","start_url":"./","scope":"./","display":"standalone","background_color":"#07121e","theme_color":"#07121e","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
